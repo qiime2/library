@@ -4,7 +4,9 @@
 <header class="header scroll-edge" class:autohide>
   <div class="contents max-width">
     <nav class="title">
+      <a href="https://rachis.org"><h2><code>rachis</code></h2></a>
       <a href="https://qiime2.org"><h2>QIIME 2</h2></a>
+      <a href="https://moshpit.qiime2.org"><h2>MOSHPIT</h2></a>
     </nav>
     <nav class="links">
       <ul>
@@ -52,8 +54,30 @@
   }
 
   .title {
+    display: flex;
+    gap: 1.25em;
     margin-right: 2em;
     margin-left: .3em;
+  }
+
+  /* six links on a phone: smaller and closer together */
+  @media (max-width: 480px) {
+    .title {
+      gap: .75em;
+      margin-right: 1em;
+    }
+
+    h2 {
+      font-size: 14px;
+    }
+
+    ul {
+      gap: .75em !important;
+    }
+
+    ul > li {
+      font-size: 12px !important;
+    }
   }
 
   .links {
