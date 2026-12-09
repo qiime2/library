@@ -14,14 +14,15 @@
 
 
 <svelte:head>
-  <title>QIIME 2 Library</title>
+  <title>rachis-library</title>
 </svelte:head>
 
 <NavBanner/>
 <nav class='pl-2 scroll-edge z-50'>
   <div class='flex max-width'>
-    <a href='/' class='mr-auto'>
-      <img id='navlogo' src='/q2library.svg' alt='QIIME 2 library logo' />
+    <a href='/' class='mr-auto' id='navlogo'>
+      <img src='/rachis-stamp.svg' alt='' />
+      <code>rachis-library</code>
     </a>
     <Navigation {entries} isActive={(path, url) => path.startsWith(url)} includeHome={true}/>
 </nav>
@@ -42,9 +43,15 @@
   }
 
   #navlogo {
-    width: 125px;
     height: 40px;
-    @apply my-1;
+    color: #1a414c;
+    text-decoration: none;
+    @apply my-1 flex items-center gap-2 font-mono text-xl font-semibold;
+  }
+
+  #navlogo img {
+    width: 40px;
+    height: 40px;
   }
 
 </style>

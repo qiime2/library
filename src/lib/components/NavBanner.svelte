@@ -8,7 +8,7 @@
     </nav>
     <nav class="links">
       <ul>
-          <li><a href="https://library.qiime2.org">Library</a></li>
+          <li><a href="https://library.rachis.org">Library</a></li>
           <li><a href="https://view.qiime2.org">View</a></li>
           <li><a href="https://forum.qiime2.org">Forum</a></li>
       </ul>
