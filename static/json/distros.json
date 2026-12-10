@@ -1,6 +1,32 @@
 {
   "plugins": [
     {
+      "owner": "bokulich-lab",
+      "name": "q2-mag",
+      "docs": "https://moshpit.qiime2.org/en/stable/",
+      "in_distro": true,
+      "distros": [
+        [
+          "2026.10",
+          "moshpit",
+          "2026.10/moshpit/released/seed-environment-conda-linux.yml"
+        ],
+        [
+          "2026.7",
+          "moshpit",
+          "2026.7/moshpit/released/seed-environment-conda-linux.yml"
+        ]
+      ],
+      "stars": 0,
+      "description": "Rachis plugin for contig binning and bin quality control.",
+      "branch": "main",
+      "last_commit": {
+        "sha": "ec46da530a190956b8cec1576bf01ef66f459a68",
+        "status": "failed",
+        "date": "2026-12-09T13:39:24Z"
+      }
+    },
+    {
       "owner": "qiime2",
       "name": "q2-types",
       "docs": "https://amplicon-docs.qiime2.org/en/stable/",
@@ -211,35 +237,9 @@
       "description": null,
       "branch": "dev",
       "last_commit": {
-        "sha": "e9f4dc730519db6b596333b31fd6cb3b4fb585a2",
+        "sha": "e3684f44f7550457a2980dac26cde49f21f6a208",
         "status": "passed",
-        "date": "2026-12-07T13:53:39Z"
-      }
-    },
-    {
-      "owner": "bokulich-lab",
-      "name": "q2-mag",
-      "docs": "https://moshpit.qiime2.org/en/stable/",
-      "in_distro": true,
-      "distros": [
-        [
-          "2026.10",
-          "moshpit",
-          "2026.10/moshpit/released/seed-environment-conda-linux.yml"
-        ],
-        [
-          "2026.7",
-          "moshpit",
-          "2026.7/moshpit/released/seed-environment-conda-linux.yml"
-        ]
-      ],
-      "stars": 0,
-      "description": "Rachis plugin for contig binning and bin quality control.",
-      "branch": "main",
-      "last_commit": {
-        "sha": "18f53c071e1396527cf5fd3a56448ac40b4569f7",
-        "status": "failed",
-        "date": "2026-12-04T09:14:47Z"
+        "date": "2026-12-09T10:44:25Z"
       }
     },
     {
@@ -742,7 +742,7 @@
           "2024.2/amplicon/released/seed-environment-conda.yml"
         ]
       ],
-      "stars": 105,
+      "stars": 106,
       "description": "REference Sequence annotation and CuRatIon Pipeline",
       "branch": "master",
       "last_commit": {
@@ -2894,7 +2894,7 @@
         ]
       ],
       "stars": 1,
-      "description": "q2-amrfinderplus: QIIME 2 plugin to find acquired antimicrobial resistance genes and point mutations in protein and/or assembled nucleotide sequences with AMRFinderPlus.",
+      "description": "A Rachis plugin to find acquired antimicrobial resistance genes and point mutations in protein and/or assembled nucleotide sequences with AMRFinderPlus.",
       "branch": "main",
       "last_commit": {
         "sha": "30e9dabe1345b93888233ebf040c36ad0844c873",
@@ -3097,7 +3097,7 @@
         ]
       ],
       "stars": 4,
-      "description": "This is a QIIME2 plugin that annotates sequence data with antimicrobial resistance gene information from CARD.",
+      "description": "This is a Rachis plugin that annotates sequence data with antimicrobial resistance gene information from CARD.",
       "branch": "main",
       "last_commit": {
         "sha": "1452355249436e6e767b4cb4df05777da617ea7c",
