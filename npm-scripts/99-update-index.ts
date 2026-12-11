@@ -1,3 +1,7 @@
+// Writes static/json/index.json for the home page, which reads only its
+// `distros`. The `plugins`, `books` and `videos` lists fed the old home page's
+// carousels: they are not currently used, and are pending deletion (together
+// with roundRows()).
 import fs from "node:fs";
 
 function roundRows(list, radix) {

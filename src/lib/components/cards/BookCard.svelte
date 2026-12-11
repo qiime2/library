@@ -1,4 +1,7 @@
 <script>
+    // Not currently used, pending deletion: the home page's documentation
+    // carousel was its only user, and the new home page (built from the
+    // Stacks page's parts) shows the books with the Stacks shelf instead.
     import BaseCard from "./BaseCard.svelte";
 
     let { url, title, description } = $props();
