@@ -3,7 +3,7 @@
     import NavBanner from "$lib/components/NavBanner.svelte";
     import Navigation from "$lib/components/Navigation.svelte";
     const entries: [string, string][] = [
-      ['/quickstart', 'Quickstart'],
+      ['/install', 'Install'],
       ['/plugins', 'Plugins'],
       ['/stacks', 'Docs'],
       ['/videos', 'Videos'],

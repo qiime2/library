@@ -43,9 +43,9 @@
 
 <article class='py-10 mb-5'>
     <Carousel entries={data.distros} expand={clientWidth > toExpand} controls={clientWidth <= toExpand}
-        title="Base Distributions" href="/quickstart">
+        title="Base Distributions" href="/install">
         {#snippet card(distro: any)}
-        <DistroCard href="/quickstart/{distro.name}" {...distro} />
+        <DistroCard href="/install/{distro.name}" {...distro} />
         {/snippet}
     </Carousel>
 </article>

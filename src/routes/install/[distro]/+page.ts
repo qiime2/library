@@ -6,7 +6,7 @@ export async function load({ params, parent, url }) {
     const aliases: string[] = distro.alt;
     if (distro.name === params.distro || aliases.includes(params.distro)) {
       if (params.distro !== distro.name) {
-        throw redirect(308, `/quickstart/${distro.name}${url.search}`);
+        throw redirect(308, `/install/${distro.name}${url.search}`);
       }
       return { distro };
     }
