@@ -5,7 +5,7 @@
     const entries: [string, string][] = [
       ['/quickstart', 'Quickstart'],
       ['/plugins', 'Plugins'],
-      ['/docs', 'Docs'],
+      ['/stacks', 'Docs'],
       ['/videos', 'Videos'],
       ['/workshops', 'Workshops'],
       ['/data-resources', 'Resources'],
