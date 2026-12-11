@@ -1,0 +1,177 @@
+/* Styles shared by the Stacks page (/stacks) and the home page, and by the
+   components in src/lib/components/stacks/: colors, section titles, the
+   random cards, and the main column beside the rail. Everything is under
+   .stacks, the class of both pages' outer element. */
+
+.stacks {
+  --teal: #1a414c;
+  --ink: #2a414c;
+  --muted: #5b6b70;
+  --rule: #d9dee0;
+  --paper: #f8f8f8;  /* card backgrounds: the nav bar's gray */
+  --mono: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, 'Courier New', monospace;
+  color: var(--ink);
+}
+.stacks code {
+  font-family: var(--mono);
+  font-size: 0.92em;
+}
+
+/* ---------- section titles ---------- */
+.stacks .section-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--teal);
+  padding-bottom: 0.35rem;
+  border-bottom: 4px solid var(--teal);
+  margin-bottom: 1.1rem;
+}
+.stacks .section-title.with-aside {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 0.75rem;
+}
+.stacks .section-more {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+.stacks .section-more a { color: var(--teal); font-weight: 600; }
+.stacks .section-more a:hover { text-decoration: underline; }
+.stacks section + section { margin-top: 2.75rem; }
+
+.stacks .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--spine);
+  flex: none;
+}
+
+/* ---------- the random cards ---------- */
+/* fixed height, so picking another one never moves the page */
+.stacks .pick-card {
+  display: flex;
+  flex-direction: column;
+  height: 13rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-left: 6px solid var(--accent);
+  border-radius: 4px;
+  padding: 0.85rem 1.1rem 0.75rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+.stacks .card-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  margin-bottom: 0.3rem;
+}
+.stacks .card-label button {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.8rem;
+  color: var(--teal);
+  cursor: pointer;
+}
+.stacks .card-label button:hover { text-decoration: underline; }
+.stacks .pick-book {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.72rem;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  --spine: var(--accent);
+}
+.stacks .pick-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--teal);
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.stacks .pick-title.page-title {
+  font-size: 1.1rem;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  margin-top: 0.1rem;
+}
+/* plugin and action names, as typed */
+.stacks .pick-title.code-title {
+  font-family: var(--mono);
+  font-size: 1.1rem;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  margin-top: 0.1rem;
+  overflow-wrap: anywhere;
+}
+.stacks .pick-title:hover { text-decoration: underline; }
+.stacks .pick-text {
+  margin-top: 0.25rem;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.stacks .pick-text.short { -webkit-line-clamp: 3; line-clamp: 3; }
+.stacks .pick-text.long { -webkit-line-clamp: 7; line-clamp: 7; }
+.stacks .card-foot {
+  margin-top: auto;
+  padding-top: 0.3rem;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+}
+.stacks .card-foot a { color: var(--teal); }
+.stacks .card-foot a:hover { text-decoration: underline; }
+.stacks .card-foot .quiet { color: var(--muted); }
+
+/* the random cards together: as many per row as fit, one on small screens */
+.stacks .picks {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  align-items: start;
+  gap: 1.5rem;
+}
+@media (max-width: 767px) {
+  .stacks .picks { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- main column and rail ---------- */
+/* the rail is beside the main column from 1024 px (its width set by each
+   page as --rail-width), below it on narrower screens */
+.stacks .columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+}
+@media (min-width: 1024px) {
+  .stacks .columns { grid-template-columns: minmax(0, 1fr) var(--rail-width, 300px); }
+}
+/* medium screens (768 to 1023 px): below the main column, the rail's news
+   and Spotlight side by side, its random cards under both */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .stacks .rail {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+    column-gap: 2.5rem;
+    align-items: start;
+  }
+  .stacks .rail > .rail-spotlight { margin-top: 0; }
+  .stacks .rail > .picks { grid-column: 1 / -1; }
+}
