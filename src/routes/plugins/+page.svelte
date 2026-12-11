@@ -12,11 +12,13 @@
 </script>
 
 <div class="max-width">
-    <header class="prose prose-sm md:prose-base lg:prose-lg mt-10">
-        <h1>Available Plugins</h1>
-        <div class="bg-blue-50 py-2 px-4 border border-blue-200 rounded-xl -mt-2">
-            <p class='!my-0 italic'>Plugins listed on the old library can be found at <a href="https://old-library.qiime2.org/plugins" target="_blank" class='whitespace-nowrap'>old-library.qiime2.org</a>.</p>
-        </div>
+    <header class="prose prose-sm md:prose-base lg:prose-lg mt-10 max-w-4xl">
+        <h1>Library Plugins</h1>
+        <p>
+            <a href="https://news.rachis.org/en/latest/glossary/#term-plugin">Plugins</a> provide analysis functionality in the form of <a href="https://news.rachis.org/en/latest/glossary/#term-action">actions</a>, and anyone can develop and distribute them.
+            By default, this page lists <a href="https://news.rachis.org/en/latest/glossary/#term-library-plugin">library (i.e., stand-alone) plugins</a> - some are used to expand the functionality of a <a href="https://news.rachis.org/en/latest/glossary/#term-distribution">distribution</a>, while others are distributed for use as their own stand-alone tools.
+            Clicking the link for a plugin will let you see what actions are available for it, where you can find its documentation, and how you can install it.
+        </p>
     </header>
     <div class='sm:flex items-end border-[#1a414c] border-b-4 pb-4 mb-4 mt-10'>
         <SearchBar />
