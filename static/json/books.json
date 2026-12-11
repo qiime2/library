@@ -31,11 +31,6 @@
       "description": ""
     },
     {
-      "url": "https://q2-boots.readthedocs.io/en/latest/",
-      "title": "q2-boots Documentation",
-      "description": ""
-    },
-    {
       "url": "https://q2-fmt.readthedocs.io/en/latest/",
       "title": "q2-fmt book",
       "description": ""
@@ -43,25 +38,46 @@
   ],
   "books": [
     {
-      "url": "https://use.qiime2.org/en/stable/",
-      "source": "https://github.com/caporaso-lab/using-qiime2",
-      "title": "Using QIIME 2",
-      "description": "Your guide to becoming a QIIME 2 Framework power user.",
+      "url": "https://docs.qiime2.org/en/stable/",
+      "source": "https://github.com/qiime2/amplicon-docs",
+      "title": "Microbiome marker gene analysis with QIIME 2",
+      "description": "Learn to use QIIME 2 for marker gene (amplicon) data analysis, from raw sequences through publication-quality visualizations and statistics.",
       "order": 0
     },
     {
-      "url": "https://develop.qiime2.org/en/stable/",
-      "source": "https://github.com/caporaso-lab/developing-with-qiime2",
-      "title": "Developing with QIIME 2",
-      "description": "Your guide for writing, testing, and distributing QIIME 2 plugins, interfaces, and documentation.",
+      "url": "https://moshpit.qiime2.org/en/stable/",
+      "source": "https://github.com/bokulich-lab/moshpit-docs",
+      "title": "Whole metagenome analysis with MOSHPIT",
+      "description": "Learn to assemble, annotate, and analyze whole metagenomes with MOSHPIT.",
       "order": 1
+    },
+    {
+      "url": "https://use.rachis.org/en/stable/",
+      "source": "https://github.com/rachis-org/using-qiime2",
+      "title": "Using rachis",
+      "description": "Learn how to leverage rachis to become a power user of QIIME 2, MOSHPIT, and other tools in the ecosystem.",
+      "order": 2
+    },
+    {
+      "url": "https://develop.rachis.org/en/stable/",
+      "source": "https://github.com/rachis-org/developing-with-qiime2",
+      "title": "Developing with rachis",
+      "description": "Ready to develop your own rachis tools, for yourself or others? We're excited to work with you - start here!",
+      "order": 3
+    },
+    {
+      "url": "https://readiab.org/",
+      "source": "https://github.com/applied-bioinformatics/iab2",
+      "title": "An Introduction to Applied Bioinformatics",
+      "description": "Written for an audience of biology undergraduates, learn core bioinformatics concepts through their implementation in Python and their application to real biological data.",
+      "order": 4
     }
   ],
   "tutorials": [
     {
-      "url": "https://docs.qiime2.org/jupyterbooks/cancer-microbiome-intervention-tutorial/",
-      "source": "https://github.com/qiime2/cancer-microbiome-intervention-tutorial",
-      "title": "QIIME 2 Cancer Microbiome Intervention Tutorial",
+      "url": "https://docs.qiime2.org/en/stable/tutorials/cancer-intervention/",
+      "source": "https://github.com/qiime2/cancer-intervention-tutorial",
+      "title": "Cancer Intervention Tutorial",
       "description": "This tutorial was originally developed for the 2022 NIH Foundation for Advanced Education in the Sciences Microbiome Bioinformatics with QIIME 2 workshop, taught online January 31 - February 4, 2022."
     },
     {

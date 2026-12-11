@@ -51,6 +51,8 @@ export async function main(catalog) {
     fs.readFileSync("./static/json/distros.json", "utf-8"),
   );
 
+  // plugins whose docs are part of a distribution's book
+  const ignoredPluginDocs = new Set(books.plugin_docs_ignore || []);
   const seenBook = new Set();
   for (const distro of distros) {
     if (!distro.docs) {
@@ -72,7 +74,7 @@ export async function main(catalog) {
   }
 
   for (const plugin of plugins) {
-    if (!plugin.docs || seenBook.has(plugin.docs)) {
+    if (!plugin.docs || seenBook.has(plugin.docs) || ignoredPluginDocs.has(plugin.name)) {
       continue;
     }
 
@@ -85,7 +87,8 @@ export async function main(catalog) {
   books = {
     distros: books.distros,
     plugins: books.plugins,
-    books: books.books,
+    // the shelf and page-index settings are only for the Stacks page
+    books: books.books.map(({ shelf, pages, ...book }) => book),
     tutorials: books.tutorials
   }
 
