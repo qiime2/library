@@ -1,8 +1,8 @@
-> This is intended for developers and people who are interested in learning more about the QIIME 2 Library. The Library is hosted at [https://library.qiime2.org](https://library.qiime2.org).
+> This is intended for developers and people who are interested in learning more about the `rachis-library`. The library is hosted at [https://library.rachis.org](https://library.rachis.org).
 
-# QIIME 2 Library
+# `rachis-library`
 
-The [QIIME 2 Library](https://library.qiime2.org) provides a means for QIIME 2 developers to host their plugins and for QIIME 2 users to discover new plugins.
+The [`rachis-library`](https://library.rachis.org) provides a means for `rachis` plugin developers to host their plugins and for users of QIIME 2, MOSHPIT and other `rachis` distributions to discover new plugins.
 
 ## Adding a plugin to the library
 
@@ -10,9 +10,9 @@ To add to the library, please consult the docs [here](https://develop.qiime2.org
 
 ## Source of data for the library
 
-The library pulls content from [the catalog](https://github.com/qiime2/library-plugins) which is generally where new items should be added. Other content is dynamically fetched from the Forum and MyST documents.
+The library pulls content from [the catalog](https://github.com/qiime2/library-catalog) which is generally where new items should be added. Other content is dynamically fetched from the Forum and MyST documents.
 
-## Developing the QIIME 2 Library
+## Developing the `rachis-library`
 
 To host the app locally, first install the dependencies (while in the root of the repo):
 
@@ -36,7 +36,7 @@ https://github.com/qiime2/library/blob/main/package.json#L12-L20
 
 The most common invocation will be:
 ```
-npm run update --catalog=<path to library-plugins repo>
+npm run update --catalog=<path to library-catalog repo>
 ```
  - It is important that the `=` sign is present otherwise `--catalog` becomes a boolean instead of a path.
  - Your path should be relative to your CWD or absolute, it should not contain shortcuts like `~`.
