@@ -15,7 +15,7 @@
             </p>
         </header>
         <div class="flex flex-col lg:flex-row lg:items-start gap-6">
-            <div class="not-prose flex flex-wrap gap-6">
+            <div class="not-prose flex flex-wrap justify-center md:justify-start gap-6">
                 {#each data.distros as distro}
                 <DistroCard href='/install/{distro.name}' {...distro} logo={logos[distro.name]} />
                 {/each}
