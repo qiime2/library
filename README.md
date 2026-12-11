@@ -1,8 +1,8 @@
-> This is intended for developers and people who are interested in learning more about the `rachis-library`. The library is hosted at [https://library.rachis.org](https://library.rachis.org).
+> This is intended for developers and people who are interested in learning more about `rachis-library`. The library is hosted at [https://library.rachis.org](https://library.rachis.org).
 
 # `rachis-library`
 
-The [`rachis-library`](https://library.rachis.org) provides a means for `rachis` plugin developers to host their plugins and for users of QIIME 2, MOSHPIT and other `rachis` distributions to discover new plugins.
+[`rachis-library`](https://library.rachis.org) provides a means for `rachis` plugin developers to host their plugins and for users of QIIME 2, MOSHPIT and other `rachis` distributions to discover new plugins.
 
 ## Adding a plugin to the library
 
@@ -12,7 +12,7 @@ To add to the library, please consult the docs [here](https://develop.qiime2.org
 
 The library pulls content from [the catalog](https://github.com/qiime2/library-catalog) which is generally where new items should be added. Other content is dynamically fetched from the Forum and MyST documents.
 
-## Developing the `rachis-library`
+## Developing `rachis-library`
 
 To host the app locally, first install the dependencies (while in the root of the repo):
 
