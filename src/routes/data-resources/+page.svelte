@@ -12,7 +12,7 @@
 <article class="scroll-edge">
     <div class="max-width">
         <div class="max-w-4xl mx-2 mt-10">
-            <MySTDocument {page} baseurl={data.baseurl}/>
+            <MySTDocument {page} baseurl={data.baseurl} skiptoc={true}/>
         </div>
     </div>
 </article>
