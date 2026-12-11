@@ -1,4 +1,7 @@
 <script>
+    // Not currently used, pending deletion: the home page's "Recently Updated
+    // Plugins" carousel was its only user, and the new home page lists
+    // stand-alone plugins in its "Install plugins" card instead.
     import BaseCard from "./BaseCard.svelte";
     let { owner, name, description } = $props();
 </script>
