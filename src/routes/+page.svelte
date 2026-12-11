@@ -38,7 +38,7 @@
 
 <div class='max-width stacks'>
     <div class="prose lg:prose-lg max-w-4xl mt-10 mb-8">
-        <h1 class='text-[#1a414c]'>Welcome to the <code>rachis-library</code></h1>
+        <h1 class='text-[#1a414c]'>Welcome to <code>rachis-library</code></h1>
         <p>
             <code>rachis-library</code> is the distribution hub for software, learning and reference materials, and data resources for <a href="https://qiime2.org">QIIME 2</a>, <a href="https://moshpit.qiime2.org">MOSHPIT</a>, and other <a href="https://rachis.org"><code>rachis</code></a>-related tools.
             Learn to <a href="https://develop.rachis.org/en/stable/plugins/tutorials/intro.html">build your own plugins</a> and <a href="https://develop.rachis.org/en/stable/plugins/how-to-guides/distribute-on-library.html">distribute them on this site</a> in <i>Developing with <code>rachis</code></i>.<br/>
