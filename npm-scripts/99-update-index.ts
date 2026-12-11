@@ -20,6 +20,8 @@ export async function main() {
 
   let books = JSON.parse(fs.readFileSync("./static/json/books.json", "utf-8"));
   let list = [ ...books.distros.map((d) => d.book), ...books.plugins, ...books.books]
+  // a distribution's docs can also be in the catalog's books
+  list = list.filter((book, i) => list.findIndex((other) => other.url === book.url) === i);
   results["books"] = roundRows(list, 6);
 
   let videos = fs.readFileSync("./static/json/videos.json", "utf-8");

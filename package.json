@@ -15,6 +15,7 @@
     "update:workshops": "npx tsx ./npm-scripts/0-update-workshops.ts ${npm_config_catalog}",
     "update:plugins": "npx tsx ./npm-scripts/1-update-plugins.ts ${npm_config_catalog}",
     "update:books": "npx tsx ./npm-scripts/2-update-books.ts ${npm_config_catalog}",
+    "update:stacks": "npx tsx ./npm-scripts/2-update-stacks.ts ${npm_config_catalog}",
     "update:myst": "npx tsx ./npm-scripts/3-update-myst.ts",
     "update:index": "npx tsx ./npm-scripts/99-update-index.ts",
     "update": "npm run update:clean && npx tsx ./npm-scripts/update.ts ${npm_config_catalog}"
