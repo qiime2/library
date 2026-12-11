@@ -43,9 +43,12 @@
         </div>
         {/if}
     </header>
+    <!-- the rule under the title stays at the content width: the stream below
+         widens to the window's edges on hover so more cards show -->
+    <div class="max-width"><div class="border-t-4 border-t-[#1a414c]"></div></div>
     <div class="stream" class:expand>
         <LazyDiv>
-            <div class='stream-grid grid grid-flow-col gap-x-[.34rem] xs:gap-y-0 lg:gap-y-6 overflow-x-scroll border-t-4 border-t-[#1a414c]' class:expand style={`--colsize: ${colsize}`}>
+            <div class='stream-grid grid grid-flow-col gap-x-[.34rem] xs:gap-y-0 lg:gap-y-6 overflow-x-scroll' class:expand style={`--colsize: ${colsize}`}>
                 {#each entries as entry}
                 <div class="px-2 flex">{@render card(entry)}</div>
                 {/each}
