@@ -2,7 +2,8 @@
     // The Spotlight: a "tool of the moment" from library-catalog's
     // books/index.yml (`spotlight`), each entry shown from its `start` to its
     // `end` date, or the fallback photo when none is current.
-    // Used on the Stacks page (/stacks) and the install page.
+    // Used on the home page, the Stacks page (/stacks) and the install pages
+    // (/install and each distribution's page, through their layout).
     import { fmt } from '$lib/scripts/fmt';
 
     let { spotlight }: { spotlight: any } = $props();
