@@ -2,7 +2,7 @@
 
 # `rachis-library`
 
-[`rachis-library`](https://library.rachis.org) provides a means for `rachis` plugin developers to host their plugins and for users of QIIME 2, MOSHPIT and other `rachis` distributions to discover new plugins.
+[`rachis-library`](https://library.rachis.org) (formerly known as the QIIME 2 Library) provides a means for `rachis` plugin developers to host their plugins and for users of QIIME 2, MOSHPIT and other `rachis` distributions to discover new plugins.
 
 ## Adding a plugin to the library
 
