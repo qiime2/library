@@ -215,7 +215,6 @@
         return ast
     })
 </script>
-<div class="max-width">
 <article class='prose max-w-4xl prose-sm md:prose-base lg:prose-lg'>
     <h1 id={distro.name}>{distro.title}</h1>
     <p>{distro.description}</p>
@@ -278,4 +277,3 @@
     <MyStMinimal {ast} />
     {/key}
 </article>
-</div>
