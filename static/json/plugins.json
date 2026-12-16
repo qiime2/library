@@ -2,6 +2,32 @@
   "plugins": [
     {
       "owner": "bokulich-lab",
+      "name": "q2-mag",
+      "docs": "https://moshpit.qiime2.org/en/stable/",
+      "in_distro": true,
+      "distros": [
+        [
+          "2026.10",
+          "moshpit",
+          "2026.10/moshpit/released/seed-environment-conda-linux.yml"
+        ],
+        [
+          "2026.7",
+          "moshpit",
+          "2026.7/moshpit/released/seed-environment-conda-linux.yml"
+        ]
+      ],
+      "stars": 0,
+      "description": "Rachis plugin for contig binning and bin quality control.",
+      "branch": "main",
+      "last_commit": {
+        "sha": "8dd4a8b099dff1cf74cacec5ae3f93e57efecfca",
+        "status": "failed",
+        "date": "2026-12-15T15:22:27Z"
+      }
+    },
+    {
+      "owner": "bokulich-lab",
       "name": "RESCRIPt",
       "docs": "https://docs.qiime2.org/en/stable/",
       "in_distro": true,
@@ -350,32 +376,6 @@
         "sha": "63720599fe6686ef632bea58f2d82b3d8b4ebb49",
         "status": "passed",
         "date": "2026-12-10T08:45:46Z"
-      }
-    },
-    {
-      "owner": "bokulich-lab",
-      "name": "q2-mag",
-      "docs": "https://moshpit.qiime2.org/en/stable/",
-      "in_distro": true,
-      "distros": [
-        [
-          "2026.10",
-          "moshpit",
-          "2026.10/moshpit/released/seed-environment-conda-linux.yml"
-        ],
-        [
-          "2026.7",
-          "moshpit",
-          "2026.7/moshpit/released/seed-environment-conda-linux.yml"
-        ]
-      ],
-      "stars": 0,
-      "description": "Rachis plugin for contig binning and bin quality control.",
-      "branch": "main",
-      "last_commit": {
-        "sha": "ec46da530a190956b8cec1576bf01ef66f459a68",
-        "status": "failed",
-        "date": "2026-12-09T13:39:24Z"
       }
     },
     {
