@@ -1,0 +1,112 @@
+{
+  "readme": {
+    "type": "root",
+    "children": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "value": "q2-pls is a Rachis plugin for multi-omics analysis with "
+          },
+          {
+            "type": "link",
+            "url": "https://mixomics.org/",
+            "children": [
+              {
+                "type": "text",
+                "value": "mixOmics"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "value": ".\nIt provides three pipelines for "
+          },
+          {
+            "type": "link",
+            "url": "https://mixomics.org/methods/diablo/",
+            "children": [
+              {
+                "type": "text",
+                "value": "DIABLO block sparse PLS-DA"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "value": ":"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "spread": false,
+        "children": [
+          {
+            "type": "listItem",
+            "spread": true,
+            "children": [
+              {
+                "type": "inlineCode",
+                "value": "tune-components-block-splsda"
+              },
+              {
+                "type": "text",
+                "value": " tunes the number of components by cross-validation."
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "spread": true,
+            "children": [
+              {
+                "type": "inlineCode",
+                "value": "select-features-block-splsda"
+              },
+              {
+                "type": "text",
+                "value": " tunes the number of selected features per block and component."
+              }
+            ]
+          },
+          {
+            "type": "listItem",
+            "spread": true,
+            "children": [
+              {
+                "type": "inlineCode",
+                "value": "fit-block-splsda"
+              },
+              {
+                "type": "text",
+                "value": " fits the final model and visualizes sample scores and feature correlations."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "releases": [],
+  "owner": "bokulich-lab",
+  "name": "q2-pls",
+  "branch": "main",
+  "docs": "https://github.com/bokulich-lab/q2-pls",
+  "last_commit": {
+    "sha": "0d8b28aaa569104c5889b001e3d7fb6f53db9557",
+    "status": "passed",
+    "date": "2026-12-17T14:36:40Z"
+  },
+  "stars": 0,
+  "description": "A Rachis plugin for multi-omics analyses (DIABLO) with mixOmics",
+  "distros": [
+    [
+      "2027.1",
+      "tiny",
+      "environment-files/q2-pls-rachis-tiny-2027.1.yml"
+    ]
+  ]
+}

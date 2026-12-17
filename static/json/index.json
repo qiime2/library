@@ -2,6 +2,26 @@
   "plugins": [
     {
       "owner": "bokulich-lab",
+      "name": "q2-pls",
+      "branch": "main",
+      "docs": "https://github.com/bokulich-lab/q2-pls",
+      "last_commit": {
+        "sha": "0d8b28aaa569104c5889b001e3d7fb6f53db9557",
+        "status": "passed",
+        "date": "2026-12-17T14:36:40Z"
+      },
+      "stars": 0,
+      "description": "A Rachis plugin for multi-omics analyses (DIABLO) with mixOmics",
+      "distros": [
+        [
+          "2027.1",
+          "tiny",
+          "environment-files/q2-pls-rachis-tiny-2027.1.yml"
+        ]
+      ]
+    },
+    {
+      "owner": "bokulich-lab",
       "name": "q2-sort-me-rna",
       "branch": "main",
       "docs": "https://github.com/bokulich-lab/q2-sort-me-rna",
@@ -159,31 +179,6 @@
           "environment-files/q2-boots-qiime2-amplicon-2024.5.yml"
         ]
       ]
-    },
-    {
-      "owner": "bokulich-lab",
-      "name": "q2-amrfinderplus",
-      "branch": "main",
-      "docs": "https://moshpit.qiime2.org/en/stable/chapters/tutorials/amr-gene-annotation/q2-amrfinderplus/intro/",
-      "last_commit": {
-        "sha": "30e9dabe1345b93888233ebf040c36ad0844c873",
-        "status": "passed",
-        "date": "2026-10-21T08:18:45Z"
-      },
-      "stars": 1,
-      "description": "A Rachis plugin to find acquired antimicrobial resistance genes and point mutations in protein and/or assembled nucleotide sequences with AMRFinderPlus.",
-      "distros": [
-        [
-          "2026.4",
-          "pathogenome",
-          "environment-files/q2-amrfinderplus-qiime2-pathogenome-2026.4.yml"
-        ],
-        [
-          "2026.4",
-          "tiny",
-          "environment-files/q2-amrfinderplus-qiime2-tiny-2026.4.yml"
-        ]
-      ]
     }
   ],
   "distros": [
@@ -305,5 +300,5 @@
       "timestamp": 1650549351
     }
   ],
-  "last_updated": "2026-12-16T20:57:02.686Z"
+  "last_updated": "2026-12-17T17:50:21.951Z"
 }
