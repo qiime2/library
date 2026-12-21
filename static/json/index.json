@@ -1,6 +1,31 @@
 {
   "plugins": [
     {
+      "owner": "qiime2",
+      "name": "q2-fmt",
+      "branch": "dev",
+      "docs": "https://q2-fmt.readthedocs.io/en/latest/",
+      "last_commit": {
+        "sha": "2390eecb9ba13aa98422a5941f6bdae84c5ed0b2",
+        "status": "failed",
+        "date": "2026-12-21T15:27:08Z"
+      },
+      "stars": 7,
+      "description": "q2-fmt is an all-in-one suite for assessing engraftment extent following Fecal Microbiota Transplants! ",
+      "distros": [
+        [
+          "2025.4",
+          "qiime2",
+          "environment-files/q2-fmt-qiime2-amplicon-2025.4-release-2025.7.yml"
+        ],
+        [
+          "2024.10",
+          "qiime2",
+          "environment-files/q2-fmt-qiime2-amplicon-2024.10.yml"
+        ]
+      ]
+    },
+    {
       "owner": "caporaso-lab",
       "name": "q2-boots",
       "branch": "main",
@@ -159,26 +184,6 @@
           "environment-files/q2-picrust2-qiime2-rachis-qiime2-2026.7.yml"
         ]
       ]
-    },
-    {
-      "owner": "caporaso-lab",
-      "name": "genome-sampler",
-      "branch": "dev",
-      "docs": "https://genome-sampler.readthedocs.io/en/latest/",
-      "last_commit": {
-        "sha": "e0d2dee26f0eb5e32156a4a7c3160714fb3e722e",
-        "status": "passed",
-        "date": "2026-10-26T08:54:54Z"
-      },
-      "stars": 7,
-      "description": "genome-sampler: sample viral genomes across time of isolation, location of isolation, and genome divergence.",
-      "distros": [
-        [
-          "2024.10",
-          "qiime2",
-          "environment-files/genome-sampler-qiime2-amplicon-2024.10.yml"
-        ]
-      ]
     }
   ],
   "distros": [
@@ -231,14 +236,14 @@
       "title": "Docs for Tiny"
     },
     {
-      "url": "https://genome-sampler.readthedocs.io/en/latest/",
-      "title": "genome-sampler documentation",
-      "source": "https://github.com/caporaso-lab/genome-sampler",
+      "url": "https://q2-fmt.readthedocs.io/en/latest/",
+      "title": "q2-fmt book",
       "description": ""
     },
     {
-      "url": "https://q2-fmt.readthedocs.io/en/latest/",
-      "title": "q2-fmt book",
+      "url": "https://genome-sampler.readthedocs.io/en/latest/",
+      "title": "genome-sampler documentation",
+      "source": "https://github.com/caporaso-lab/genome-sampler",
       "description": ""
     }
   ],
@@ -300,5 +305,5 @@
       "timestamp": 1650549351
     }
   ],
-  "last_updated": "2026-12-20T17:04:50.414Z"
+  "last_updated": "2026-12-21T20:57:58.446Z"
 }

@@ -11,7 +11,99 @@
     "base": "https://develop.qiime2.org/en/stable/",
     "pretty": true
   },
+  "q2-fmt": {
+    "base": "https://q2-fmt.readthedocs.io/en/latest/",
+    "pretty": false
+  },
+  "q2-vsearch": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-types": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-taxa": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-stats": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-sample-classifier": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-quality-control": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-phylogeny": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-mystery-stew": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-metadata": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-longitudinal": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-fragment-insertion": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-composition": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-demux": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-quality-filter": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-feature-table": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-feature-classifier": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-emperor": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-diversity-lib": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
   "q2-diversity": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-deblur": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-dada2": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-cutadapt": {
+    "base": "https://docs.qiime2.org/en/stable/",
+    "pretty": true
+  },
+  "q2-alignment": {
     "base": "https://docs.qiime2.org/en/stable/",
     "pretty": true
   },
@@ -31,15 +123,7 @@
     "base": "https://github.com/bokulich-lab/q2-pls",
     "pretty": true
   },
-  "q2-sample-classifier": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
   "q2-vizard": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-phylogeny": {
     "base": "https://docs.qiime2.org/en/stable/",
     "pretty": true
   },
@@ -48,18 +132,6 @@
     "pretty": false
   },
   "RESCRIPt": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-types": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-diversity-lib": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-feature-table": {
     "base": "https://docs.qiime2.org/en/stable/",
     "pretty": true
   },
@@ -79,10 +151,6 @@
     "base": "https://moshpit.qiime2.org/en/stable/",
     "pretty": false
   },
-  "q2-dada2": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
   "q2-core": {
     "base": "https://github.com/bokulich-lab/q2-core",
     "pretty": true
@@ -99,47 +167,7 @@
     "base": "https://genome-sampler.readthedocs.io/en/latest/",
     "pretty": false
   },
-  "q2-demux": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-vsearch": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-longitudinal": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-mystery-stew": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
   "q2-fastp": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-stats": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-taxa": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-deblur": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-metadata": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-alignment": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-quality-filter": {
     "base": "https://docs.qiime2.org/en/stable/",
     "pretty": true
   },
@@ -151,36 +179,12 @@
     "base": "https://moshpit.qiime2.org/en/stable/chapters/tutorials/amr-gene-annotation/q2-rgi/intro/",
     "pretty": true
   },
-  "q2-emperor": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-fragment-insertion": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
   "q2-sourmash": {
     "base": "https://moshpit.qiime2.org/en/stable/",
     "pretty": false
   },
   "q2-kmerizer": {
     "base": "https://github.com/bokulich-lab/q2-kmerizer/blob/main/README.md",
-    "pretty": true
-  },
-  "q2-composition": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-cutadapt": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-feature-classifier": {
-    "base": "https://docs.qiime2.org/en/stable/",
-    "pretty": true
-  },
-  "q2-quality-control": {
-    "base": "https://docs.qiime2.org/en/stable/",
     "pretty": true
   },
   "q2-ena-uploader": {
@@ -226,10 +230,6 @@
   "q2-deseq2": {
     "base": "https://github.com/bokulich-lab/q2-deseq2",
     "pretty": true
-  },
-  "q2-fmt": {
-    "base": "https://q2-fmt.readthedocs.io/en/latest/",
-    "pretty": false
   },
   "q2-qsip2": {
     "base": "https://github.com/caporaso-lab/q2-qsip2/blob/main/tutorial/tutorial.md",
